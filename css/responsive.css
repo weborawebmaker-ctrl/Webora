@@ -1,0 +1,306 @@
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero-grid,
+    .two-column {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-grid {
+        padding: 70px 0;
+    }
+
+    .hero-image {
+        max-width: 700px;
+        margin: auto;
+    }
+
+    .service-grid,
+    .values-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+    }
+
+    .pricing-banner,
+    .cta-content {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .hero-features {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+@media (max-width: 680px) {
+
+    .navbar {
+        height: 68px;
+    }
+
+    .brand img {
+    width: 78px;
+    }
+
+    /* Mobile menu */
+
+    .menu-toggle {
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+    .menu-toggle span {
+        width: 25px;
+        height: 2px;
+
+        background: #0f172a;
+
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+
+        top: 68px;
+        left: 0;
+        right: 0;
+
+        background: white;
+
+        padding: 20px 4%;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 0;
+
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 12px;
+    }
+
+    .nav-cta {
+        text-align: center;
+
+        margin-top: 8px;
+    }
+
+
+    /* Hero */
+
+    .hero h1 {
+        font-size: 43px;
+
+        letter-spacing: -1.5px;
+    }
+
+    .hero-content > p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+
+    /* Sections */
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .service-grid,
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Features */
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature {
+        padding: 22px 0;
+    }
+
+    .feature:nth-child(even) {
+        padding-left: 0;
+
+        border-left: 0;
+    }
+
+
+    /* Pricing */
+
+    .pricing-banner {
+        padding: 32px;
+    }
+
+
+    /* Footer */
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+
+        gap: 30px;
+    }
+
+    .footer-grid > div:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+
+        gap: 8px;
+    }
+
+    .philosophy-section {
+        padding: 75px 0;
+    }
+
+    .philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .philosophy-heading h2 {
+        max-width: 100%;
+    }
+
+    .philosophy-main {
+        font-size: 20px;
+    }
+
+    .page-hero {
+        padding: 80px 0;
+    }
+
+    .page-hero h1 {
+        font-size: 42px;
+    }
+
+    .page-hero p {
+        font-size: 16px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-large-text {
+        font-size: 20px;
+    }
+
+    .about-model-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 40px;
+    }
+
+    .about-values-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin-top: 40px;
+    }
+
+    .brand-promise {
+        text-align: left;
+    }
+
+    .service-page-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .service-page-card {
+        padding: 30px 26px;
+    }
+
+    .service-page-intro {
+        min-height: auto;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 40px;
+    }
+
+    .process-step {
+        padding: 25px 20px;
+    }
+
+    /* Pricing */
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .pricing-card {
+        padding: 30px 26px;
+    }
+
+    .pricing-top p {
+        min-height: auto;
+    }
+
+    .pricing-process {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 40px;
+    }
+
+    .pricing-process-step {
+        padding: 25px 20px;
+    }
+
+    /* Contact */
+
+    .contact-page-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .contact-form-wrapper {
+        padding: 28px 22px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .form-submit {
+        width: 100%;
+    }
+}
